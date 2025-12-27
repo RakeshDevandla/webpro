@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard - ABC College</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="app.js"></script>
+</head>
+<body class="dashboard-body">
+    <div class="particles" id="particles"></div>
+
+    <div class="loading-overlay" id="globalLoader">
+        <div class="loader-circle"></div>
+        <div class="loader-text">Loading...</div>
+    </div>
+
+    <header class="header">
+        <div class="header-left">
+            <div class="logo-row">
+                <h2 class="college-name">ABC College</h2>
+                <div class="college-logo"></div>
+            </div>
+            <h3 class="platform-title">Peer Review & Collaboration Platform</h3>
+        </div>
+        <div class="header-right">
+            <div class="profile-icon" id="adminProfileIcon">
+                <span>A</span>
+            </div>
+            <button class="logout-btn" id="logoutAdmin">Logout</button>
+        </div>
+    </header>
+
+    <nav class="nav-tabs" id="adminTabs">
+        <button class="nav-tab active" data-tab="admin-projects">Projects</button>
+        <button class="nav-tab" data-tab="admin-submissions">Submissions</button>
+        <button class="nav-tab" data-tab="admin-feedback">Feedback & Reviews</button>
+        <button class="nav-tab" data-tab="admin-profile">Profile</button>
+    </nav>
+
+    <main id="adminContent" class="content-card"></main>
+
+    <footer class="footer">
+        &copy; 2025 ABC College • Peer Review & Collaboration Platform
+    </footer>
+</body>
+</html>

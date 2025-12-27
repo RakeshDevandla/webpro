@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ABC College - Login</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="app.js"></script>
+</head>
+<body class="login-body">
+    <div class="particles" id="particles"></div>
+
+    <div class="loading-overlay" id="globalLoader">
+        <div class="loader-circle"></div>
+        <div class="loader-text">Loading...</div>
+    </div>
+
+    <div class="login-container" id="loginPage">
+        <div class="login-card">
+            <div class="login-inner">
+                <div class="logo-row">
+                    <h2 class="college-name">ABC College</h2>
+                    <div class="college-logo"></div>
+                </div>
+                <h3 class="platform-title">Peer Review & Collaboration Platform</h3>
+
+                <form id="loginForm">
+                    <div class="form-group">
+                        <input type="text" id="username" placeholder="Username" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="password" id="password" placeholder="Password" required>
+                    </div>
+                    <button type="submit" class="login-btn">Login</button>
+                    <div class="login-extra">
+                        <span>Secure peer feedback for better projects</span>
+                        <a id="forgotToggle">Forgot password?</a>
+                    </div>
+                    <div class="forgot-panel" id="forgotPanel">
+                        <p>Hint: Username is karthik / sujith / rakesh / admin. Password is a 5-digit ID (31901, 31904, 31730) or 12345 for admin.</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        &copy; 2025 ABC College • Peer Review & Collaboration Platform
+    </footer>
+</body>
+</html>
